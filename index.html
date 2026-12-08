@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Globus2.0 — приложения для Android</title>
-<meta name="description" content="Приложения разработчика Globus2.0 (ИП Лобанов М. В.) для Android в RuStore: «Мой стиль», «Самогипноз», «Коды ошибок БТ», «Моя норма», «Выживание в ЧС».">
+<meta name="description" content="Приложения разработчика Globus2.0 (ИП Лобанов М. В.) для Android в RuStore: «Мой стиль», «Самогипноз», «Коды ошибок БТ», «Моя норма», «Выживание в ЧС», «Разделить на А4», «Рисовать легко».">
 <style>
   :root{
     --bg:#f6f6f8; --card:#ffffff; --text:#1d1e23; --muted:#5f626b; --line:#e3e4e8;
@@ -37,6 +37,9 @@
   .btn{align-self:flex-start;margin-top:6px;background:var(--accent);color:var(--accent-text);
        text-decoration:none;font-weight:600;padding:10px 18px;border-radius:999px}
   .btn:hover{opacity:.88}
+  .card .btn{margin-top:auto}
+  .card.donate .btn{margin-top:6px}
+  .secondary{font-size:14px;font-weight:600;align-self:flex-start}
   .contacts p{margin:4px 0}
   a{color:inherit}
   .card.donate{flex-direction:row;gap:22px;align-items:center;flex-wrap:wrap}
@@ -55,41 +58,50 @@
   <h2>Приложения</h2>
   <div class="apps">
     <div class="card main">
-      <span class="tag">Новое</span>
       <div class="head"><img src="icons/mystile.png" alt=""><h3>Мой стиль</h3></div>
       <p>Подбор образов из твоего гардероба и примерка на виртуальной модели. Виртуальный стилист собирает образы под повод: прогулка, офис, вечер, праздник.</p>
       <a class="btn" href="https://www.rustore.ru/catalog/app/ru.mystile.app">Открыть в RuStore</a>
     </div>
     <div class="card">
-      <span class="tag">Новое</span>
       <div class="head"><img src="icons/selfhypnosis.png" alt=""><h3>Самогипноз</h3></div>
       <p>Курс из 6 уроков самогипноза: голосовые сеансы с женским или мужским голосом, фоновая музыка, дневник практик. Работает без интернета.</p>
       <a class="btn" href="https://www.rustore.ru/catalog/app/ru.mizzail.selfhypnosis">Открыть в RuStore</a>
     </div>
     <div class="card">
-      <span class="tag">Новое</span>
       <div class="head"><img src="icons/errorcodes.png" alt=""><h3>Коды ошибок БТ</h3></div>
       <p>Что означает код ошибки газового котла или стиральной машины и что делать.</p>
       <a class="btn" href="https://www.rustore.ru/catalog/app/ru.manualhub.repairs">Открыть в RuStore</a>
+      <a class="secondary" href="https://repairs.manual-hub.ru/">Открыть сайт справочника</a>
+    </div>
+    <div class="card">
+      <div class="head"><img src="https://static.rustore.ru/2026/11/26/68/apk/2063795469/content/ICON/5d84e526-4626-4313-9c45-4e3dbfd0c807.png" alt=""><h3>Разделить на А4</h3></div>
+      <p>Печать больших референсов, выкроек, чертежей и PDF на обычном принтере А4. Настройка масштаба, полей, нахлёста и линий склейки.</p>
+      <a class="btn" href="https://www.rustore.ru/catalog/app/ru.mizzail.pdfa4">Открыть в RuStore</a>
+    </div>
+    <div class="card">
+      <div class="head"><img src="https://static.rustore.ru/2026/11/26/46/apk/2063794457/content/ICON/1b2e69fa-03d9-476a-b3a1-2832f8e7c130.png" alt=""><h3>Рисовать легко</h3></div>
+      <p>ИИ-помощник в масляной живописи: пошаговый разбор картины по фото, подбор материалов, смешивание красок и наглядные этапы работы.</p>
+      <a class="btn" href="https://www.rustore.ru/catalog/app/ru.mizzail.easyart">Открыть в RuStore</a>
     </div>
     <div class="card">
       <div class="head"><img src="icons/aquahabit.png" alt=""><h3>Моя норма</h3></div>
-      <p>Трекер воды, калорий и привычек.</p>
+      <p>Трекер воды, калорий и привычек с расчётом персональных норм.</p>
       <a class="btn" href="https://www.rustore.ru/catalog/app/ru.aquahabit.tracker">Открыть в RuStore</a>
+      <a class="secondary" href="https://mizzail.github.io/norma-quiz/">Рассчитать норму онлайн</a>
     </div>
     <div class="card">
       <div class="head"><img src="icons/survival.png" alt=""><h3>Выживание в ЧС</h3></div>
-      <p>Справочник действий в чрезвычайных ситуациях — работает без интернета.</p>
+      <p>Справочник действий в чрезвычайных ситуациях и калькулятор запасов воды и продуктов. Работает без интернета.</p>
       <a class="btn" href="https://www.rustore.ru/catalog/app/com.survivalguide.app">Открыть в RuStore</a>
     </div>
   </div>
 
   <h2>Поддержать разработчика</h2>
   <div class="card donate">
-    <img src="https://mystile.ru/img/donate_qr.png" alt="QR-код для поддержки разработчика">
+    <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAbwAAAG8AQAAAACNyy1yAAACfElEQVR4nO2cTY7rIBCEq59mDzfI/Y81N4AT1CxofmJ7MYmt4eEUiiIb8wkjtZruMmDEWyX/e48DBAoUKFCgQIECBQp8GbRWIiwCebgw2zSY+6oCPx0MLKU9YPJ6BB41WHCMAu8CNp/Jb7MHzYwJpcb/u1O9pkeBAl8pX/sqCwTAHAEgG7Id6VoLjVHgPcADWyVgAAKRo1vslT0KFPhe6bbanWeOzJHZGIhA2zc41aNAgW+WTUrlydT+NzQgybTQGAXeA3S/uolI/TYbsxHgrsFSYxR4K9AizKyoqfw2ZAPg/nbQWsv13FcV+KngEAMEMrl9kj71k3ShFT77KwYQOAl8jlcH+2z1bq5huJWtCpxoq81Ki0EmdHMNXiO/KnAquI0BvBTTTU9tmrnKVgXO9avNo46GOq4K6CYtWxU411ZTnehrADDmVm7DkK0KnAX271YWaIHIhkALNKCIq+XaisqaY03DFhqjwHuAu3z/WbDqskB5lKQDCJwMluV/FtHTq+xfBCzCHmxtrupRoMAXi8cAvg7QI4HEbAipNfJ5P9B65UJjFHgPsM7pQ3rVp/5x9n/WYBUDCPxzsOZWdRGgp1HZhjQKKCtasw0VC41R4D3A7ldHB+vPmmbVxFVIsxI4GdxuU21ya/WlvhUrteRrvTEKXBysMUBNmvpcX5V/11ov61GgwLNg38eagLqitRwO4KcEBBbx6qoeBQo8CdpjWLWS/L/EA4PE+l+8qsBPAg/2saJEAgBCKpFAuSUgfVXgPPBgHyvr4QAcTgboWtbZHgUKPAdma9Fp312F/lG1f3u9qkeBAl8rh2eq/KLorGCBAgUKFChQoECBfwH+AJSc8Gl27gcuAAAAAElFTkSuQmCC" alt="QR-код для поддержки разработчика">
     <div class="txt">
       <p>Если приложения вам пригодились — можно поддержать разработку любой суммой. Наведите камеру телефона на QR-код или нажмите кнопку.</p>
-      <a class="btn" href="https://mystile.ru/donate.html">☕ Поддержать</a>
+      <a class="btn" href="https://yoomoney.ru/to/4100119411538004">☕ Поддержать</a>
     </div>
   </div>
 
