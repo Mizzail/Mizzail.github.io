@@ -23,10 +23,14 @@
   header h1{margin:0;font-size:32px;letter-spacing:-.5px}
   header p{margin:6px 0 0;color:var(--muted)}
   h2{font-size:14px;text-transform:uppercase;letter-spacing:1.5px;color:var(--muted);margin:40px 0 14px}
-  .apps{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}
+  .apps{display:grid;gap:14px;grid-template-columns:repeat(6,minmax(0,1fr))}
+  .apps>.card{grid-column:span 2}
+  .apps>.card.main{grid-column:span 3}
+  @media(max-width:780px){.apps{grid-template-columns:repeat(2,minmax(0,1fr))}.apps>.card,.apps>.card.main{grid-column:span 1}}
+  @media(max-width:540px){.apps{grid-template-columns:minmax(0,1fr)}}
   .card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px;
         display:flex;flex-direction:column;gap:10px}
-  .card.main{grid-column:1/-1;border-color:var(--gold)}
+  .card.main{border-color:var(--gold)}
   .card h3{margin:0;font-size:20px}
   .head{display:flex;align-items:center;gap:14px}
   .head img{width:56px;height:56px;border-radius:14px;flex:none;box-shadow:0 2px 6px rgba(0,0,0,.25)}
@@ -62,6 +66,12 @@
       <p>Справочник действий в чрезвычайных ситуациях и калькулятор запасов воды и продуктов. Работает без интернета.</p>
       <a class="btn" href="https://www.rustore.ru/catalog/app/com.survivalguide.app">Открыть в RuStore</a>
     </div>
+    <div class="card main">
+      <div class="head"><img src="icons/mystile.png" alt=""><h3>Мой стиль</h3></div>
+      <p>Подбор образов из твоего гардероба и примерка на виртуальной модели. Виртуальный стилист собирает образы под повод: прогулка, офис, вечер, праздник.</p>
+      <a class="btn" href="https://www.rustore.ru/catalog/app/ru.mystile.app">Открыть в RuStore</a>
+      <a class="secondary" href="https://mystile.ru/app/">Веб-версия</a>
+    </div>
     <div class="card">
       <div class="head"><img src="https://static.rustore.ru/2026/11/26/68/apk/2063795469/content/ICON/5d84e526-4626-4313-9c45-4e3dbfd0c807.png" alt=""><h3>Разделить на А4</h3></div>
       <p>Печать больших референсов, выкроек, чертежей и PDF на обычном принтере А4. Настройка масштаба, полей, нахлёста и линий склейки.</p>
@@ -85,21 +95,15 @@
       <a class="secondary" href="https://repairs.manual-hub.ru/">Открыть сайт справочника</a>
     </div>
     <div class="card">
-      <div class="head"><img src="icons/mystile.png" alt=""><h3>Мой стиль</h3></div>
-      <p>Подбор образов из твоего гардероба и примерка на виртуальной модели. Виртуальный стилист собирает образы под повод: прогулка, офис, вечер, праздник.</p>
-      <a class="btn" href="https://www.rustore.ru/catalog/app/ru.mystile.app">Открыть в RuStore</a>
-      <a class="secondary" href="https://mystile.ru/app/">Веб-версия</a>
+      <div class="head"><img src="icons/artpro.png" alt="" onerror="this.style.display='none'"><h3>Арт-Про: уроки рисования</h3></div>
+      <p>Бесплатные пошаговые уроки рисования карандашом, маслом и в других техниках. Смешивание красок, иллюстрации и домашние задания. Работает без интернета.</p>
+      <a class="btn" href="https://www.rustore.ru/catalog/app/ru.mizzail.artpro">Открыть в RuStore</a>
     </div>
     <div class="card">
       <div class="head"><img src="icons/aquahabit.png" alt=""><h3>Моя норма</h3></div>
       <p>Трекер воды, калорий и привычек с расчётом персональных норм.</p>
       <a class="btn" href="https://www.rustore.ru/catalog/app/ru.aquahabit.tracker">Открыть в RuStore</a>
       <a class="secondary" href="https://mizzail.github.io/norma-quiz/">Рассчитать норму онлайн</a>
-    </div>
-    <div class="card">
-      <div class="head"><img src="icons/artpro.png" alt="" onerror="this.style.display='none'"><h3>Арт-Про: уроки рисования</h3></div>
-      <p>Бесплатные пошаговые уроки рисования карандашом, маслом и в других техниках. Смешивание красок, иллюстрации и домашние задания. Работает без интернета.</p>
-      <a class="btn" href="https://www.rustore.ru/catalog/app/ru.mizzail.artpro">Открыть в RuStore</a>
     </div>
   </div>
 
